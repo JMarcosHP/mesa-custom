@@ -143,6 +143,9 @@ BuildRequires:  pkgconfig(wayland-protocols) >= 1.49
 
 # Fix Freedreno compilation with GCC 11 (CentOS 9)
 Patch0:         0001-tu-autotune-use-unique_ptr-rp_histories_t-to-fix-GCC.patch
+# meson: check TLSDESC support with a shared library
+# https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/45593
+Patch1:         0001-meson-check-TLSDESC-support-with-a-shared-library.patch
 
 BuildRequires:  meson
 BuildRequires:  gcc
