@@ -12,3 +12,5 @@ mesa-*/
 /syn-*.tar.gz
 /unicode-ident-*.tar.gz
 /rustc-hash-*.tar.gz
+/meson-*.tar.gz
+/spirv-llvm-translator-*.tar.gz
